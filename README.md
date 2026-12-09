@@ -85,25 +85,25 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Iea Domain Security](https://apis.io/security/iea/iea-domain-security/)
+- [International Energy Agency (IEA) Domain Security](https://apis.io/security/iea/iea-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Iea Plans Pricing](https://apis.io/plans/iea/iea-plans-pricing/)
+- [International Energy Agency (IEA) Plans Pricing](https://apis.io/plans/iea/iea-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Iea Rate Limits](https://apis.io/rate-limits/iea/iea-rate-limits/)
+- [International Energy Agency (IEA) Rate Limits](https://apis.io/rate-limits/iea/iea-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Iea Finops](https://apis.io/finops/iea/iea-finops/)
+- [International Energy Agency (IEA) Finops](https://apis.io/finops/iea/iea-finops/)
 
 ## Where to find this API
 
@@ -117,18 +117,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 14.8** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 13.1** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 26.3 |
+| Operational transparency | 23.8 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
-**Agent readiness 2.5** — human-only
+**Agent readiness 10.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -136,7 +136,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | — |
-| Auth Clarity | — |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
@@ -151,8 +151,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | served (partial credit) |
 
-**Regulatory alignment 4.9** — Energy & Utilities
+**Regulatory alignment 0.0** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/iea/](https://apis.io/providers/iea/).
 
